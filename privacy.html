@@ -1,0 +1,149 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Privacy Policy — ShopSheet</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", Roboto, sans-serif;
+      background: #f8faf9;
+      color: #0f172a;
+      line-height: 1.7;
+    }
+    .wrap {
+      max-width: 780px;
+      margin: 0 auto;
+      padding: 40px 20px 64px;
+    }
+    header {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      margin-bottom: 24px;
+      border-bottom: 1px solid #e2e8f0;
+      padding-bottom: 16px;
+    }
+    h1 { margin: 0; font-size: 24px; }
+    h2 { margin-top: 28px; font-size: 18px; color: #0f766e; }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8f0;
+      border-radius: 12px;
+      padding: 24px;
+      margin-bottom: 24px;
+    }
+    .lang-nav a {
+      color: #0f766e;
+      text-decoration: none;
+      font-weight: 600;
+      margin-left: 14px;
+    }
+    ul { padding-left: 20px; }
+    code {
+      background: #f1f5f9;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 0.9em;
+    }
+    .meta { color: #64748b; font-size: 13px; margin-top: 4px; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <div>
+        <h1>ShopSheet Privacy Policy</h1>
+        <div class="meta">Last updated: December 22, 2026</div>
+      </div>
+      <nav class="lang-nav">
+        <a href="#en">English</a>
+        <a href="#ja">日本語</a>
+      </nav>
+    </header>
+
+    <section id="en" class="card">
+      <h2>1. Summary</h2>
+      <p>
+        ShopSheet is designed as a <strong>local-first Chrome extension</strong>. All Shopify public catalog reading,
+        CSV generation, original image ZIP packaging, and price/stock diff comparisons happen directly inside your browser.
+      </p>
+
+      <h2>2. Data We Do NOT Collect</h2>
+      <ul>
+        <li>We do <strong>not</strong> collect browsing history, store URLs, domain names, or product titles/prices you export.</li>
+        <li>We do <strong>not</strong> request all-sites (<code>&lt;all_urls&gt;</code>) access; ShopSheet only reads the active tab when you explicitly click the extension icon.</li>
+        <li>We do <strong>not</strong> sell, rent, or transfer user data to third parties or data brokers.</li>
+      </ul>
+
+      <h2>3. Local Browser Storage</h2>
+      <p>
+        ShopSheet stores daily free-tier export counts, your anonymous telemetry opt-in preference, and compact store
+        catalog snapshots for diff checks locally via <code>chrome.storage.local</code>. You can clear this data at any
+        time by uninstalling the extension or clearing extension storage.
+      </p>
+
+      <h2>4. Optional Anonymous Usage Counts (Zero PII)</h2>
+      <p>
+        To improve product quality, ShopSheet may send strictly anonymous aggregate event counts (event name such as
+        <code>export_csv_shopify</code>, UI language <code>en</code>/<code>ja</code>, plan type <code>free</code>/<code>pro</code>,
+        and UTC date). No IP addresses, URLs, store names, cookies, or personal identifiers are stored. You can disable
+        anonymous usage counts at any time from the checkbox at the bottom of the extension popup.
+      </p>
+
+      <h2>5. Payments (Pro Plan)</h2>
+      <p>
+        Optional Pro subscriptions ($4.99/month) are processed securely via <strong>ExtensionPay</strong> and
+        <strong>Stripe</strong>. ShopSheet never receives or stores your credit card details. Billing information is
+        governed by ExtensionPay's and Stripe's respective privacy policies.
+      </p>
+
+      <h2>6. Contact</h2>
+      <p>
+        For privacy inquiries or support requests, please contact us via the support link listed on the ShopSheet Chrome
+        Web Store page.
+      </p>
+    </section>
+
+    <section id="ja" class="card">
+      <h2>1. 概要（日本語）</h2>
+      <p>
+        ShopSheet は<strong>100%ローカル処理</strong>を基本とする Chrome 拡張機能です。Shopify公開カタログの読取、
+        CSV生成、原寸画像ZIP作成、前回比の価格・在庫差分チェックはすべてお使いのブラウザ内で完結します。
+      </p>
+
+      <h2>2. 収集しないデータ</h2>
+      <ul>
+        <li>閲覧履歴、アクセス先URL、ストアのドメイン名、出力した商品名・価格データは一切収集・送信しません。</li>
+        <li>全サイトへのアクセス権限（<code>&lt;all_urls&gt;</code>）は要求しません。拡張アイコンをクリックした現在タブのみを読み取ります。</li>
+        <li>ユーザーデータを第三者へ販売・共有・広告利用することは一切ありません。</li>
+      </ul>
+
+      <h2>3. ブラウザ内ローカル保存</h2>
+      <p>
+        無料枠の日次利用回数、匿名計測のON/OFF設定、前回チェックとの価格・在庫差分用スナップショットは、お使いの端末の
+        <code>chrome.storage.local</code> にのみ保存されます。拡張機能を削除することでいつでも消去できます。
+      </p>
+
+      <h2>4. 匿名利用カウント（個人情報ゼロ・オプトアウト可能）</h2>
+      <p>
+        品質改善のため、個人や閲覧サイトを一切特定できないイベント集計（イベント名・表示言語 <code>ja</code>/<code>en</code>・
+        プラン区分 <code>free</code>/<code>pro</code>・UTC日付のみ）を送信する場合があります。IPアドレス・URL・商品名・
+        Cookie・個人識別子は一切保存しません。拡張ポップアップ下部のチェックボックスからいつでも無効化できます。
+      </p>
+
+      <h2>5. 有料プラン決済</h2>
+      <p>
+        Proプラン（月額 $4.99）の決済は <strong>ExtensionPay</strong> および <strong>Stripe</strong> を通じて安全に処理されます。
+        開発者がクレジットカード番号等を受け取ったり保存したりすることはありません。
+      </p>
+
+      <h2>6. お問い合わせ</h2>
+      <p>
+        プライバシーに関するご質問は、Chrome Web Store 掲載ページのサポート連絡先よりご連絡ください。
+      </p>
+    </section>
+  </div>
+</body>
+</html>

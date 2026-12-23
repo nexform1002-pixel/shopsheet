@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ShopSheet — Shopify Catalog &amp; Original Image Exporter</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", "Hiragino Sans", "Yu Gothic UI", Roboto, sans-serif;
+      background: #f6f8f7;
+      color: #0f172a;
+      line-height: 1.6;
+    }
+    .wrap { max-width: 860px; margin: 0 auto; padding: 48px 20px 72px; }
+    .hero {
+      background: #ffffff;
+      border: 1px solid #e2e8e5;
+      border-radius: 16px;
+      padding: 36px 28px;
+      margin-bottom: 24px;
+    }
+    .tag {
+      display: inline-block;
+      background: #ecfdf5;
+      color: #065f46;
+      border: 1px solid #a7f3d0;
+      font-size: 12px;
+      font-weight: 700;
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 { margin: 0 0 10px; font-size: 30px; letter-spacing: -0.02em; }
+    .lead { margin: 0; color: #475569; font-size: 15px; }
+    .grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 16px;
+      margin-bottom: 24px;
+    }
+    .card {
+      background: #ffffff;
+      border: 1px solid #e2e8e5;
+      border-radius: 12px;
+      padding: 20px;
+    }
+    h2 { margin: 0 0 10px; font-size: 17px; color: #0f766e; }
+    ul { margin: 0; padding-left: 18px; color: #334155; font-size: 14px; }
+    li { margin-bottom: 6px; }
+    footer { text-align: center; color: #64748b; font-size: 13px; margin-top: 28px; }
+    a { color: #0f766e; }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <section class="hero">
+      <span class="tag">Chrome Extension (Manifest V3) • EN / 日本語</span>
+      <h1>ShopSheet</h1>
+      <p class="lead">
+        Export Shopify public catalogs to Excel-safe UTF-8 CSV and full-resolution original image ZIPs locally in 1 click.
+        No all-sites permissions. No account required to start.<br />
+        Shopify公開カタログをExcel文字化けゼロのCSV・原寸画像ZIPで1クリック出力。100%ローカル処理・最小権限。
+      </p>
+    </section>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Excel-Safe CSV Export</h2>
+        <ul>
+          <li>Shopify Admin import-compatible format</li>
+          <li>Flat 1-row-per-SKU analysis format</li>
+          <li>UTF-8 BOM (no garbled Japanese/Unicode)</li>
+          <li>Leading-zero SKU &amp; 13-digit barcode protection</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Original Image ZIP</h2>
+        <ul>
+          <li>Strips thumbnail resize parameters automatically</li>
+          <li>Packages full-resolution images locally into ZIP</li>
+          <li>Clean folder/filename structure by product handle</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Price &amp; Stock Diff Check</h2>
+        <ul>
+          <li>Compares with your previous local snapshot</li>
+          <li>Highlights new items, price drops, and sold-out SKUs</li>
+          <li>Export change history as CSV (Pro)</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Free Plan — $0</h2>
+        <ul>
+          <li>Up to 3 exports / day</li>
+          <li>Up to 25 products per CSV export</li>
+          <li>Sample image ZIP (1 product / up to 5 images)</li>
+          <li>Local diff summary preview</li>
+        </ul>
+      </div>
+      <div class="card">
+        <h2>Pro Plan — $4.99 / month</h2>
+        <ul>
+          <li>Unlimited daily exports</li>
+          <li>Full store &amp; collection pagination (no 25-product cap)</li>
+          <li>Unlimited original-resolution image ZIP downloads</li>
+          <li>Full price &amp; stock change CSV export</li>
+        </ul>
+      </div>
+    </div>
+
+    <footer>
+      <a href="./privacy.html">Privacy Policy / プライバシーポリシー</a>
+    </footer>
+  </div>
+</body>
+</html>
