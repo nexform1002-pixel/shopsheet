@@ -3,7 +3,12 @@
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>ShopSheet — Shopify Catalog &amp; Original Image Exporter</title>
+  <title>ShopSheet — Shopify Product CSV, Excel &amp; Original Image Exporter</title>
+  <meta name="description" content="Export Shopify public products to Excel-safe UTF-8 CSV and full-resolution original image ZIPs locally in 1 click. Active tab only, zero all-sites permission." />
+  <meta property="og:title" content="ShopSheet — Shopify Product CSV, Excel &amp; Original Image Exporter" />
+  <meta property="og:description" content="1-click Shopify product CSV (UTF-8 BOM) &amp; original full-resolution image ZIP exporter. 100% local Chrome extension." />
+  <meta property="og:type" content="website" />
+  <meta property="og:url" content="https://nexform1002-pixel.github.io/shopsheet/" />
   <style>
     body {
       margin: 0;
@@ -32,7 +37,21 @@
       margin-bottom: 12px;
     }
     h1 { margin: 0 0 10px; font-size: 30px; letter-spacing: -0.02em; }
-    .lead { margin: 0; color: #475569; font-size: 15px; }
+    .lead { margin: 0 0 22px; color: #475569; font-size: 15px; }
+    .cta-row { display: flex; flex-wrap: wrap; gap: 12px; align-items: center; }
+    .cta-btn {
+      display: inline-block;
+      background: #0f766e;
+      color: #ffffff;
+      text-decoration: none;
+      font-weight: 700;
+      font-size: 15px;
+      padding: 12px 22px;
+      border-radius: 10px;
+      transition: background 0.15s ease;
+    }
+    .cta-btn:hover { background: #0d5f59; }
+    .cta-note { font-size: 13px; color: #64748b; }
     .grid {
       display: grid;
       grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
@@ -49,24 +68,35 @@
     ul { margin: 0; padding-left: 18px; color: #334155; font-size: 14px; }
     li { margin-bottom: 6px; }
     footer { text-align: center; color: #64748b; font-size: 13px; margin-top: 28px; }
-    a { color: #0f766e; }
+    footer a { color: #0f766e; margin: 0 10px; }
   </style>
 </head>
 <body>
   <div class="wrap">
     <section class="hero">
-      <span class="tag">Chrome Extension (Manifest V3) • EN / 日本語</span>
-      <h1>ShopSheet</h1>
+      <span class="tag">Chrome Extension (Manifest V3) • EN / 日本語 • 100% Local</span>
+      <h1>ShopSheet — Shopify Product CSV &amp; Image Exporter</h1>
       <p class="lead">
-        Export Shopify public catalogs to Excel-safe UTF-8 CSV and full-resolution original image ZIPs locally in 1 click.
+        Export Shopify public products to Excel-safe UTF-8 CSV and full-resolution original image ZIPs locally in 1 click.
         No all-sites permissions. No account required to start.<br />
-        Shopify公開カタログをExcel文字化けゼロのCSV・原寸画像ZIPで1クリック出力。100%ローカル処理・最小権限。
+        Shopify公開商品をExcel文字化けゼロのCSV・原寸画像ZIPで1クリック一括保存。100%ローカル処理・最小権限。
       </p>
+      <div class="cta-row">
+        <a
+          class="cta-btn"
+          href="https://chromewebstore.google.com/detail/dcngegopbngamnghlncccmnfhaocojbo"
+          target="_blank"
+          rel="noopener noreferrer"
+        >
+          Add to Chrome (Free) / Chromeに追加
+        </a>
+        <span class="cta-note">Free tier included • Optional Pro $4.99/mo</span>
+      </div>
     </section>
 
     <div class="grid">
       <div class="card">
-        <h2>Excel-Safe CSV Export</h2>
+        <h2>Excel-Safe Product CSV</h2>
         <ul>
           <li>Shopify Admin import-compatible format</li>
           <li>Flat 1-row-per-SKU analysis format</li>
@@ -78,8 +108,8 @@
         <h2>Original Image ZIP</h2>
         <ul>
           <li>Strips thumbnail resize parameters automatically</li>
+          <li>Auto-fixes mismatched CDN extensions via magic bytes</li>
           <li>Packages full-resolution images locally into ZIP</li>
-          <li>Clean folder/filename structure by product handle</li>
         </ul>
       </div>
       <div class="card">
@@ -114,6 +144,7 @@
     </div>
 
     <footer>
+      <a href="https://chromewebstore.google.com/detail/dcngegopbngamnghlncccmnfhaocojbo" target="_blank" rel="noopener noreferrer">Chrome Web Store</a>
       <a href="./privacy.html">Privacy Policy / プライバシーポリシー</a>
     </footer>
   </div>
